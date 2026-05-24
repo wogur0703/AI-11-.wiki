@@ -109,55 +109,118 @@ AI 시대의 대학생 공부 방법 발표자료 만들어줘.
 
 Step 1: 프로젝트 정리
 
-### 프로젝트명
+<html>
+<body>
+<!--StartFragment--><h2 data-section-id="nwn4zh" data-start="1021" data-end="1031">프로젝트명</h2>
+<p data-start="1032" data-end="1048"><strong data-start="1032" data-end="1048">FreshMate AI</strong></p>
+<h2 data-section-id="1eoefe3" data-start="1050" data-end="1060">주제/컨셉</h2>
+<p data-start="1061" data-end="1090">AI를 활용한 냉장고 식재료 관리 및 레시피 추천 앱</p>
+<h2 data-section-id="16ljgx8" data-start="1092" data-end="1104">핵심 아이디어</h2>
+<p data-start="1105" data-end="1171">냉장고 속 재료를 사진으로 찍거나 입력하면 AI가 유통기한을 관리하고, 남은 재료로 만들 수 있는 요리를 추천해주는 앱</p>
+<h2 data-section-id="17o75js" data-start="1173" data-end="1181">주요 기능</h2>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 
-Speed Symphony
+기능 | 내용
 
-### 주제/컨셉
+-- | --
 
-F1 레이싱의 속도감, 긴장감, 승부욕, 에너지를 이미지와 음악으로 표현하는 AI 종합 프로젝트이다.
-레이스 시작 전의 긴장감, 질주하는 순간, 마지막 결승선을 통과하는 장면을 시각적 이미지와 음악으로 구성한다.
+식재료 등록 | 냉장고 속 재료를 사진 또는 텍스트로 입력
 
-### 주요 결과물
+유통기한 알림 | 오래된 재료를 먼저 알려줌
 
-F1 레이싱 콘셉트 이미지 5장
-레이싱 분위기의 배경음악 1곡
-이미지와 음악을 활용한 짧은 영상 또는 발표용 시각 자료
-발표자료 PPT 초안
+레시피 추천 | 남은 재료로 만들 수 있는 요리 추천
 
-### 예상 발표시간
+장보기 목록 생성 | 부족한 재료 자동 정리
 
-약 7분
+음식물 쓰레기 감소 | 버려지는 재료를 줄이는 데 도움
+
+</div></div><!--EndFragment-->
+</body>
+</html>
 
 Step 2: Gamma로 발표자료 생성
 
 프롬프트 
 
-AI 도구를 활용한 F1 레이싱 종합 프로젝트 발표자료를 만들어줘.
+AI 도구를 활용한 스마트 생활 앱 기획 발표자료를 만들어줘.
 
-프로젝트명은 “Speed Symphony”이고, 주제는 F1의 속도감, 긴장감, 에너지, 승부욕을 이미지와 음악으로 표현하는 것이다.
+프로젝트명:
+FreshMate AI
 
-발표 구성은 다음과 같이 해줘.
+프로젝트 주제:
+AI 기반 냉장고 식재료 관리 및 레시피 추천 앱
 
-프로젝트 소개
-팀 소개
-기획 의도
-사용한 AI 도구 설명
-제작 과정
-사용한 프롬프트 예시
-주요 결과물 소개
-어려웠던 점과 해결 방법
-느낀 점
+프로젝트 설명:
+FreshMate AI는 냉장고 속 식재료를 사진이나 텍스트로 등록하면 AI가 재료를 분석하고,
+유통기한 관리, 레시피 추천, 장보기 목록 생성을 도와주는 스마트 생활 앱이다.
+사용자는 남은 재료를 효율적으로 활용할 수 있고, 음식물 낭비를 줄이며,
+더 건강하고 편리한 식생활을 유지할 수 있다.
 
-[Speed-Symphony.pdf](https://github.com/user-attachments/files/27946708/Speed-Symphony.pdf)
+발표 대상:
+대학교 AI디지털전환 수업 발표
+
+발표 시간:
+약 10분
+
+슬라이드 수:
+10장
+
+포함할 내용:
+1. 프로젝트 소개
+2. 아이디어 배경 및 문제점
+3. 해결 아이디어
+4. 앱 주요 기능
+5. 타겟 사용자
+6. 사용한 AI 도구
+7. 제작 과정
+8. UI 컨셉 이미지 소개
+9. 기대 효과 및 시장성
+10. 어려웠던 점과 해결 방법
+11. 느낀 점
+12. Q&A
+
+디자인 스타일:
+밝고 깔끔한 스마트 키친 앱 스타일,
+화이트, 그린, 크림/베이지 계열을 중심으로 사용하고,
+신선한 채소, 냉장고, 레시피 카드, 앱 UI 화면을 강조해줘.
+과도한 텍스트는 줄이고 발표용으로 깔끔하게 구성해줘.
+
+슬라이드마다 핵심 문장과 불릿 포인트 중심으로 정리해줘.
+
+[FreshMate-AI.pdf](https://github.com/user-attachments/files/28188498/FreshMate-AI.pdf)
 
 
 ## Step 3: 내용 보강
 
 ### 추가할 내용
 
-<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/4acc568b-c79c-4643-ad1f-dcd775709754" />
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 
-이미지 생성 프롬프트
+결과물 | 넣을 위치
 
-밤의 서킷을 질주하는 F1 차량, 모션 블러, 강렬한 조명, 긴장감 있는 분위기, 역동적인 구도
+-- | --
+
+FreshMate AI 메인 화면 | 프로젝트 소개
+
+냉장고 식재료 관리 화면 | 앱 주요 기능
+
+레시피 추천 화면 | 해결 아이디어 / 주요 기능
+
+유통기한 알림 화면 | 주요 기능
+
+장보기 목록 화면 | 기대 효과
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+A modern mobile app UI concept for FreshMate AI,
+an AI-powered refrigerator ingredient management and recipe recommendation app,
+clean white and green interface, fresh vegetables, fridge inventory screen,
+expiration date alerts, recipe cards, shopping list screen,
+minimal smart kitchen app design, realistic product mockup, high quality
+
+
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/0293dc49-7600-4edd-8ea7-eaeaf3cb9d81" />
